@@ -1,6 +1,6 @@
 cask "switchbar" do
-  version "1.7.1"
-  sha256 "2243393b298816cd18b9ef00c870b6f2670e4cf97f6d6205f4e969e7bdbb49a5"
+  version "1.8.0"
+  sha256 "5cdb49a4a61fcf20c68d755000ba3a99c7aaaa8bb20abe6cc98574ea87657349"
 
   url "https://github.com/mlopezaragon/SwitchBar/releases/download/v#{version}/SwitchBar-#{version}.dmg"
   name "SwitchBar"
